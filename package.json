@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "expo-camera": "^17.0.9",
+    "react-native-vision-camera": "^4.7.2"
+  }
+}
